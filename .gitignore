@@ -1,0 +1,59 @@
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+.env
+.env.*
+*.coverage
+.coverage.*
+*.py,cover
+coverage.xml
+htmlcov/
+*.mo
+
+# Django specific
+media/
+staticfiles/
+static/
+local_settings.py
+
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+
+# ---- Node / React ----
+node_modules/
+build/
+dist/
+.npm/
+.cache/
+.yarn/
+.pnp.*
+.pnp.js
+
+# ---- IDE / Editors ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ---- Docker ----
+*.pid
+*.seed
+*.pid.lock
+*.sock
+docker-compose.override.yml
+
+# ---- Others ----
+*.bak
+*.tmp
+*.orig
